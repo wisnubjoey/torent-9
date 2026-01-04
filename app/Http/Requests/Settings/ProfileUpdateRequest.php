@@ -19,12 +19,11 @@ class ProfileUpdateRequest extends FormRequest
         return [
             'name' => ['required', 'string', 'max:255'],
 
-            'email' => [
+            'phone' => [
                 'required',
                 'string',
-                'lowercase',
-                'email',
-                'max:255',
+                'regex:/^(\+62|62|0)[0-9]{9,12}$/',
+                'max:15',
                 Rule::unique(User::class)->ignore($this->user()->id),
             ],
         ];

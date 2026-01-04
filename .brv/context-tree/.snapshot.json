@@ -1,5 +1,26 @@
 {
-  "createdAt": "2026-01-04T13:56:14.204Z",
-  "files": {},
+  "createdAt": "2026-01-04T17:08:14.475Z",
+  "files": {
+    "authentication/phone_based_login_frontend/phone_based_authentication_frontend.md": {
+      "hash": "eecb1e81740aaeb059ce1a53bddc913efa0c0fa6f60f7d92d243fac21b2c931a",
+      "size": 899
+    },
+    "testing/overview/testing_strategy_overview.md": {
+      "hash": "590579bdb150645ad845ba7ae5484bdadf7f20cbdb7591e22f11f103979045d7",
+      "size": 970
+    },
+    "testing/factories_and_features/model_factories_and_feature_flags.md": {
+      "hash": "966de21cafd07383f7a159244c6e335cddcd26f4396f620f70a52fbbfabf8011",
+      "size": 651
+    },
+    "testing/key_patterns/key_testing_patterns.md": {
+      "hash": "d5b48a303e9fc584833d82755911a72fd6b434c20c0069e77d0115241af875bb",
+      "size": 696
+    },
+    "authentication/phone_based_login/phone_based_authentication.md": {
+      "hash": "85592e594e10e05361dd071f9ef66df46f179e388bbb39a118210109c4cb557f",
+      "size": 742
+    }
+  },
   "version": 1
 }
