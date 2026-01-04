@@ -10,10 +10,10 @@ import AuthLayout from '@/layouts/auth-layout';
 
 interface ResetPasswordProps {
     token: string;
-    email: string;
+    phone: string;
 }
 
-export default function ResetPassword({ token, email }: ResetPasswordProps) {
+export default function ResetPassword({ token, phone }: ResetPasswordProps) {
     return (
         <AuthLayout
             title="Reset password"
@@ -23,24 +23,24 @@ export default function ResetPassword({ token, email }: ResetPasswordProps) {
 
             <Form
                 {...update.form()}
-                transform={(data) => ({ ...data, token, email })}
+                transform={(data) => ({ ...data, token, phone })}
                 resetOnSuccess={['password', 'password_confirmation']}
             >
                 {({ processing, errors }) => (
                     <div className="grid gap-6">
                         <div className="grid gap-2">
-                            <Label htmlFor="email">Email</Label>
+                            <Label htmlFor="phone">Phone number</Label>
                             <Input
-                                id="email"
-                                type="email"
-                                name="email"
-                                autoComplete="email"
-                                value={email}
+                                id="phone"
+                                type="tel"
+                                name="phone"
+                                autoComplete="tel"
+                                value={phone}
                                 className="mt-1 block w-full"
                                 readOnly
                             />
                             <InputError
-                                message={errors.email}
+                                message={errors.phone}
                                 className="mt-2"
                             />
                         </div>
